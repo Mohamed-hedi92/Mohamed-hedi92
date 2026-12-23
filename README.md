@@ -33,7 +33,9 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
 
 ## 🚀 Direkt ausprobieren
 
-Das Schachspiel startet mit Docker, ohne Datenbank und ohne API-Schlüssel:
+**[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)** (der erste Aufruf kann etwas dauern, bis der Server wach ist)
+
+Oder lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
 
 ```bash
 git clone https://github.com/Mohamed-hedi92/chess-app.git
@@ -62,7 +64,7 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 *Spielregeln und Suche in reinem Java.*
 
-- [♜ Schach](https://github.com/Mohamed-hedi92/chess-app) - Mit Rochade, En passant und Bauernumwandlung. Der Computergegner sucht mit Negamax und Alpha-Beta-Schnitt.
+- [♜ Schach](https://github.com/Mohamed-hedi92/chess-app) - Mit Rochade, En passant und Bauernumwandlung. Der Computergegner sucht mit Negamax und Alpha-Beta-Schnitt. [Live spielen](https://chess-app-ue6y.onrender.com/)
 
 ## 🧰 Technik
 
