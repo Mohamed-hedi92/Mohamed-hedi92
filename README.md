@@ -16,26 +16,35 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/Mohamed-hedi92/careerai-cv-analyzer"><img src="assets/careerai.svg" alt="CareerAI: Lebenslauf und Stellenanzeige abgleichen"></a><br>
       <a href="https://github.com/Mohamed-hedi92/careerai-cv-analyzer"><sub><b>CareerAI</b></sub></a>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/Mohamed-hedi92/quarkus-app-mongo"><img src="assets/movie-collection.svg" alt="Movie Collection: Filme verwalten und suchen"></a><br>
       <a href="https://github.com/Mohamed-hedi92/quarkus-app-mongo"><sub><b>Movie Collection</b></sub></a>
     </td>
-    <td align="center" width="33%" valign="top">
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/Mohamed-hedi92/chess-app"><img src="assets/chess.svg" alt="Schach gegen den Computer"></a><br>
       <a href="https://github.com/Mohamed-hedi92/chess-app"><sub><b>Schach</b></sub></a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/Mohamed-hedi92/hotel-projekt"><img src="assets/hotel.svg" alt="Royal Hotel: Zimmer online buchen"></a><br>
+      <a href="https://github.com/Mohamed-hedi92/hotel-projekt"><sub><b>Royal Hotel</b></sub></a>
     </td>
   </tr>
 </table>
 
 ## 🚀 Direkt ausprobieren
 
-**[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)** (der erste Aufruf kann etwas dauern, bis der Server wach ist)
+- **[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)**
+- **[🏨 Hotel-Demo ansehen](https://royal-hotel-demo.onrender.com)**
 
-Oder lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
+Der erste Aufruf kann etwas dauern, bis der Server wach ist.
+
+Das Schachspiel läuft auch lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
 
 ```bash
 git clone https://github.com/Mohamed-hedi92/chess-app.git
@@ -56,9 +65,10 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 ### 🌐 Full-Stack
 
-*Vom REST-Endpunkt bis zur Oberfläche.*
+*Von der Datenbank bis zur Oberfläche.*
 
 - [🎬 Movie Collection](https://github.com/Mohamed-hedi92/quarkus-app-mongo) - Filme anlegen, bearbeiten und suchen. Quarkus und MongoDB im Backend, React mit TypeScript im Frontend, Tests und Builds mit GitHub Actions.
+- [🏨 Royal Hotel](https://github.com/Mohamed-hedi92/hotel-projekt) - Website für ein erfundenes Hotel mit Zimmerbuchung und Admin-Bereich. PHP 8 ohne Framework, MariaDB, PHPUnit und Docker. Das letzte freie Zimmer kann nicht doppelt gebucht werden. Lernprojekt von 2021, 2026 mit KI-Unterstützung (Claude Code) modernisiert. [Live-Demo](https://royal-hotel-demo.onrender.com)
 
 ### ♟️ Spiele und Algorithmen
 
@@ -70,7 +80,7 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 | Bereich | Werkzeuge |
 | --- | --- |
-| **Backend** | Java, Spring Boot, REST, Maven |
+| **Backend** | Java, Spring Boot, REST, Maven, PHP |
 | **Datenbanken** | PostgreSQL, Oracle SQL und PL/SQL, MySQL |
 | **Tests** | JUnit, Mockito, Cucumber |
 | **CI/CD** | GitHub Actions, GitLab CI, Jenkins, Docker, SonarQube |
