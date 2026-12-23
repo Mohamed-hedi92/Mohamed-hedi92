@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d">
+<title id="t">CareerAI</title><desc id="d">Dokument mit abgehakten Anforderungen</desc>
+<style>svg{--bg:#eaf0ff;--ink:#14213d;--mut:#4b5a75;--acc:#2457d6;--card:#ffffff;--line:#cfd8e6}@media (prefers-color-scheme:dark){svg{--bg:#0f1a33;--ink:#f2f5fb;--mut:#aab6cc;--acc:#7ea6ff;--card:#1b2740;--line:#3a4a6b}}.bg{fill:var(--bg)}.s-bg{stroke:var(--bg);fill:none}.ink{fill:var(--ink)}.s-ink{stroke:var(--ink);fill:none}.mut{fill:var(--mut)}.s-mut{stroke:var(--mut);fill:none}.acc{fill:var(--acc)}.s-acc{stroke:var(--acc);fill:none}.card{fill:var(--card)}.s-card{stroke:var(--card);fill:none}.line{fill:var(--line)}.s-line{stroke:var(--line);fill:none}</style>
+<rect class="bg" width="1280" height="720" rx="36"/>
+<rect class="acc" x="80" y="96" width="96" height="14" rx="7"/>
+<text class="ink" x="76" y="236" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3">CareerAI</text>
+<text class="mut" x="80" y="330" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="500">Lebenslauf und Stelle</text>
+<text class="mut" x="80" y="396" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="500">abgleichen, Anschreiben</text>
+<text class="mut" x="80" y="462" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="500">aus belegten Fakten</text>
+<text class="acc" x="80" y="636" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="38" font-weight="700">Spring Boot · React · KI</text>
+<g transform="translate(790 120)"><rect class="line" x="70" y="-14" width="330" height="440" rx="24" transform="rotate(6 235 206)"/>
+<rect class="card s" x="10" y="0" width="340" height="440" rx="24"/><rect class="s-line" x="10" y="0" width="340" height="440" rx="24" stroke-width="5"/>
+<circle class="acc" cx="78" cy="72" r="32"/><rect class="ink" x="130" y="50" width="160" height="20" rx="10"/><rect class="line" x="130" y="84" width="110" height="14" rx="7"/>
+<path class="s-acc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M52 170l16 16 30-34"/><rect class="line" x="130" y="161" width="170" height="18" rx="9"/><path class="s-acc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M52 240l16 16 30-34"/><rect class="line" x="130" y="231" width="130" height="18" rx="9"/><circle class="s-line" cx="75" cy="310" r="18" stroke-width="8"/><rect class="line" x="130" y="301" width="160" height="18" rx="9"/><path class="s-acc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M52 380l16 16 30-34"/><rect class="line" x="130" y="371" width="110" height="18" rx="9"/></g>
+</svg>
