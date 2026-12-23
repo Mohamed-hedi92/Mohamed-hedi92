@@ -35,14 +35,21 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
       <a href="https://github.com/Mohamed-hedi92/hotel-projekt"><sub><b>Royal Hotel</b></sub></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <a href="https://github.com/Mohamed-hedi92/lunch-break-organizer"><img src="assets/lunch-break.svg" width="50%" alt="Mittag: Lunch-Break-Organizer für gemeinsame Mittagspausen"></a><br>
+      <a href="https://github.com/Mohamed-hedi92/lunch-break-organizer"><sub><b>Lunch-Break-Organizer</b></sub></a>
+    </td>
+  </tr>
 </table>
 
 ## 🚀 Direkt ausprobieren
 
 - **[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)**
 - **[🏨 Hotel-Demo ansehen](https://royal-hotel-demo.onrender.com)**
+- **[🥗 Mittagspause planen](https://mohamed-hedi92.github.io/lunch-break-organizer/)**
 
-Der erste Aufruf kann etwas dauern, bis der Server wach ist.
+Bei Schach und Hotel kann der erste Aufruf etwas dauern, bis der Server wach ist.
 
 Das Schachspiel läuft auch lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
 
@@ -69,6 +76,12 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 - [🎬 Movie Collection](https://github.com/Mohamed-hedi92/quarkus-app-mongo) - Filme anlegen, bearbeiten und suchen. Quarkus und MongoDB im Backend, React mit TypeScript im Frontend, Tests und Builds mit GitHub Actions.
 - [🏨 Royal Hotel](https://github.com/Mohamed-hedi92/hotel-projekt) - Website für ein erfundenes Hotel mit Zimmerbuchung und Admin-Bereich. PHP 8 ohne Framework, MariaDB, PHPUnit und Docker. Das letzte freie Zimmer kann nicht doppelt gebucht werden. Lernprojekt von 2021, 2026 mit KI-Unterstützung (Claude Code) modernisiert. [Live-Demo](https://royal-hotel-demo.onrender.com)
+
+### 🎨 Frontend
+
+*Oberfläche und Regeln sauber getrennt, ohne Server.*
+
+- [🥗 Lunch-Break-Organizer](https://github.com/Mohamed-hedi92/lunch-break-organizer) - Findet für 100 erfundene Personen passende Mittagspausen: mit wem, wann und in welchem Restaurant. Berücksichtigt Termine, Homeoffice, Allergien, Budget und Öffnungszeiten. React 19 mit TypeScript, automatische Tests mit GitHub Actions. [Live-Demo](https://mohamed-hedi92.github.io/lunch-break-organizer/)
 
 ### ♟️ Spiele und Algorithmen
 
