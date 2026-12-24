@@ -21,8 +21,8 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
       <a href="https://github.com/Mohamed-hedi92/careerai-cv-analyzer"><sub><b>CareerAI</b></sub></a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Mohamed-hedi92/quarkus-app-mongo"><img src="assets/movie-collection.svg" alt="Movie Collection: Filme verwalten und suchen"></a><br>
-      <a href="https://github.com/Mohamed-hedi92/quarkus-app-mongo"><sub><b>Movie Collection</b></sub></a>
+      <a href="https://github.com/Mohamed-hedi92/filmregal"><img src="assets/filmregal.svg" alt="Filmregal: Filme sammeln und suchen"></a><br>
+      <a href="https://github.com/Mohamed-hedi92/filmregal"><sub><b>Filmregal</b></sub></a>
     </td>
   </tr>
   <tr>
@@ -51,10 +51,11 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
 
 - **[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)**
 - **[🏨 Hotel-Demo ansehen](https://royal-hotel-demo.onrender.com)**
+- **[🎬 Filmregal ansehen](https://filmregal-demo.onrender.com/)**
 - **[🥗 Mittagspause planen](https://mohamed-hedi92.github.io/lunch-break-organizer/)**
 - **[✅ Aufgaben mit Tagwerk planen](https://tagwerk-demo.onrender.com/)**
 
-Bei Schach, Hotel und Tagwerk kann der erste Aufruf etwas dauern, bis der Server wach ist.
+Außer bei der Mittagspause kann der erste Aufruf etwas dauern, bis der Server wach ist.
 
 Das Schachspiel läuft auch lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
 
@@ -79,7 +80,7 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 *Von der Datenbank bis zur Oberfläche.*
 
-- [🎬 Movie Collection](https://github.com/Mohamed-hedi92/quarkus-app-mongo) - Filme anlegen, bearbeiten und suchen. Quarkus und MongoDB im Backend, React mit TypeScript im Frontend, Tests und Builds mit GitHub Actions.
+- [🎬 Filmregal](https://github.com/Mohamed-hedi92/filmregal) - Filmsammlung mit eigenem Regal pro Besucher: Filme anlegen, bearbeiten und suchen. Quarkus und MongoDB im Backend, React mit TypeScript im Frontend, Tests und Builds mit GitHub Actions. 2026 mit KI-Unterstützung (Claude Code) überarbeitet. [Live-Demo](https://filmregal-demo.onrender.com/)
 - [🏨 Royal Hotel](https://github.com/Mohamed-hedi92/hotel-projekt) - Website für ein erfundenes Hotel mit Zimmerbuchung und Admin-Bereich. PHP 8 ohne Framework, MariaDB, PHPUnit und Docker. Das letzte freie Zimmer kann nicht doppelt gebucht werden. Lernprojekt von 2021, 2026 mit KI-Unterstützung (Claude Code) modernisiert. [Live-Demo](https://royal-hotel-demo.onrender.com)
 - [✅ Tagwerk](https://github.com/Mohamed-hedi92/tagwerk-todo-app) - Todo-App mit eigener Liste pro Besucher. Spring Boot und JPA im Backend, React im Frontend. Aus der OpenAPI-Beschreibung wird das Java-Interface erzeugt. Tests mit JUnit, Jest und Playwright. 2025 bei meinem damaligen Arbeitgeber entstanden, aufbauend auf einem kleinen Java-Programm eines Kollegen. 2026 mit KI-Unterstützung (Claude Code) überarbeitet. [Live-Demo](https://tagwerk-demo.onrender.com/)
 
