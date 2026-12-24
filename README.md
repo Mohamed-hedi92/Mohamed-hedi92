@@ -36,9 +36,13 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2" valign="top">
-      <a href="https://github.com/Mohamed-hedi92/lunch-break-organizer"><img src="assets/lunch-break.svg" width="50%" alt="Mittag: Lunch-Break-Organizer für gemeinsame Mittagspausen"></a><br>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/Mohamed-hedi92/lunch-break-organizer"><img src="assets/lunch-break.svg" alt="Mittag: Lunch-Break-Organizer für gemeinsame Mittagspausen"></a><br>
       <a href="https://github.com/Mohamed-hedi92/lunch-break-organizer"><sub><b>Lunch-Break-Organizer</b></sub></a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/Mohamed-hedi92/tagwerk-todo-app"><img src="assets/tagwerk.svg" alt="Tagwerk: Todo-App mit eigener Liste pro Besucher"></a><br>
+      <a href="https://github.com/Mohamed-hedi92/tagwerk-todo-app"><sub><b>Tagwerk</b></sub></a>
     </td>
   </tr>
 </table>
@@ -48,8 +52,9 @@ Java-Backend-Entwickler aus Bonn mit über 3 Jahren Erfahrung in Projekten für 
 - **[♜ Schach live spielen](https://chess-app-ue6y.onrender.com/)**
 - **[🏨 Hotel-Demo ansehen](https://royal-hotel-demo.onrender.com)**
 - **[🥗 Mittagspause planen](https://mohamed-hedi92.github.io/lunch-break-organizer/)**
+- **[✅ Aufgaben mit Tagwerk planen](https://tagwerk-demo.onrender.com/)**
 
-Bei Schach und Hotel kann der erste Aufruf etwas dauern, bis der Server wach ist.
+Bei Schach, Hotel und Tagwerk kann der erste Aufruf etwas dauern, bis der Server wach ist.
 
 Das Schachspiel läuft auch lokal mit Docker, ohne Datenbank und ohne API-Schlüssel:
 
@@ -76,6 +81,7 @@ Danach <http://localhost:8080> öffnen und gegen den Computer spielen.
 
 - [🎬 Movie Collection](https://github.com/Mohamed-hedi92/quarkus-app-mongo) - Filme anlegen, bearbeiten und suchen. Quarkus und MongoDB im Backend, React mit TypeScript im Frontend, Tests und Builds mit GitHub Actions.
 - [🏨 Royal Hotel](https://github.com/Mohamed-hedi92/hotel-projekt) - Website für ein erfundenes Hotel mit Zimmerbuchung und Admin-Bereich. PHP 8 ohne Framework, MariaDB, PHPUnit und Docker. Das letzte freie Zimmer kann nicht doppelt gebucht werden. Lernprojekt von 2021, 2026 mit KI-Unterstützung (Claude Code) modernisiert. [Live-Demo](https://royal-hotel-demo.onrender.com)
+- [✅ Tagwerk](https://github.com/Mohamed-hedi92/tagwerk-todo-app) - Todo-App mit eigener Liste pro Besucher. Spring Boot und JPA im Backend, React im Frontend. Aus der OpenAPI-Beschreibung wird das Java-Interface erzeugt. Tests mit JUnit, Jest und Playwright. 2025 bei meinem damaligen Arbeitgeber entstanden, aufbauend auf einem kleinen Java-Programm eines Kollegen. 2026 mit KI-Unterstützung (Claude Code) überarbeitet. [Live-Demo](https://tagwerk-demo.onrender.com/)
 
 ### 🎨 Frontend
 
